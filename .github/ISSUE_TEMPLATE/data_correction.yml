@@ -1,0 +1,26 @@
+name: Data correction
+description: Correct model pricing, context, benchmarks, or metadata.
+title: "data: "
+labels: ["data", "needs-source"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model ID or name
+      placeholder: claude-sonnet-4-20250514
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction
+      description: What value should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Link to the provider docs, benchmark report, or API output.
+    validations:
+      required: true
