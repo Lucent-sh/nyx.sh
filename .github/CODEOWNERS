@@ -1,0 +1,4 @@
+* @your-org/maintainers
+/data/models.json @your-org/data-maintainers
+/src/fetch/ @your-org/data-maintainers
+/.github/workflows/ @your-org/release-maintainers
