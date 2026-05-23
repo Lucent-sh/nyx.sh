@@ -68,7 +68,7 @@ jobs:
           cp "target/${{ matrix.target }}/release/nyx${{ matrix.ext }}" "dist/nyx-${version}-${{ matrix.target }}${{ matrix.ext }}"
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nyx-${{ matrix.target }}
           path: dist/*
